@@ -156,7 +156,7 @@ el traspaso del dominio personalizado es el último paso.
 
 ## ☕ Support & Sponsorship
 
-This project is maintained entirely by [Gontzi](https://ka0s.site/me) as a gift to the open-source community. It has no monthly fees, no "Pro" plans, and no limits.
+This project is maintained entirely by [Gontzi](https://github.com/gontzi) as a gift to the open-source community. It has no monthly fees, no "Pro" plans, and no limits.
 
 If this tool saves you time or money, consider supporting its maintenance:
 
